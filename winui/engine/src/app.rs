@@ -172,7 +172,7 @@ impl Engine {
                 .truncate(false)
                 .open(dir.join("session.lock"))?;
             lock.try_lock()
-                .context("Another Uninstall preview has this profile open")?;
+                .context("Another Uninstall window has this profile open")?;
             match State::load(&dir) {
                 Ok(saved) => self.state = saved,
                 Err(e) => {
