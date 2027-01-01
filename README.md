@@ -39,6 +39,13 @@ Compare the hash with the entry in [SHA256SUMS.txt](https://github.com/rusty-win
 
 Appearance, Worksets and `history.json` are local to `%LOCALAPPDATA%\Rusty\Uninstall.WinUI`. History contains the latest complete per-source baseline and up to 1,000 UTC observations and actions (24 MiB total). Candidate file lists stay in memory unless exported. Copies and exports may include private names, paths, IDs and timestamps. The tool does not upload these records.
 
+## App updates
+
+**App updates > Check for updates** compares this copy with the latest stable release on GitHub.
+Turn on **Check automatically** for daily checks while the app is open and an in-app notice for each new version.
+Checks are optional and off by default. They request only this app's public release address, never upload
+your files or install anything. Check preferences and results are saved locally.
+
 ## Worksets and offline guide
 
 Open **Worksets** from the sidebar or press **Ctrl+Alt+J**. Search page names,
